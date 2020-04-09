@@ -42,6 +42,9 @@ TraderTweaker.addTrader("tradesmen:beef_trader","entity.tradesmen.carltwo.name",
     ]);
 
 ```
+
+If you are using a translatable name, make sure to add the name to your language files:
+
 `en_us.json`
 ```json
 {
