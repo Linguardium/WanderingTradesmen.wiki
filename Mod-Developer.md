@@ -14,7 +14,7 @@ dependencies {
 }
 ```
 
-Next, make a LibCD tweaker script and place it in resources/data/<yourmodid>/tweakers/
+Next, make a LibCD tweaker script and place it in `resources\data\<yourmodid>\tweakers\`
  - Understand that LibCD supports more languages than just javascript, but for this demonstration we will use javascript.
 
 ```javascript
