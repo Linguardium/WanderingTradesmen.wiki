@@ -13,4 +13,4 @@ dependencies {
 	include "io.github.Linguardium:WanderingTradesmen:${project.tradesment_version}"
 }
 ```
-Now, just make a LibCD [Tweaker Script](Tweaker_Script) to generate your traders!
+Now, just make a LibCD [Tweaker Script](Tweaker Script) to generate your traders!
