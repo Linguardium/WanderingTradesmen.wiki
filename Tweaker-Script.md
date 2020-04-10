@@ -1,4 +1,4 @@
-Make a LibCD tweaker script and place it in `resources\data\<yourmodid>\tweakers\`
+Make a LibCD tweaker script and place it in `resources\data\<yourmodid>\tweakers\` for mod makes or `\data\<your modpack namespace>\tweakers` for modpack makers
  - Understand that LibCD supports more languages than just javascript, but for this demonstration we will use javascript.
 
 ```javascript
