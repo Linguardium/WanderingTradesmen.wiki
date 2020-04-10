@@ -63,6 +63,6 @@ If you are using a translatable name, make sure to add the name to your language
 `en_us.json`
 ```json
 {
-  "entity.tradesmen.carltwo.name": "All Beef"
+  "entity.tradesmen.carlone.name": "All Beef"
 }
 ```
