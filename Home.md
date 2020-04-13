@@ -2,7 +2,7 @@
 Hello, yes? 
 Yes you. Let's begin.
 
-If you had to eat anyone in the world, what color would the nail polish be?
+If all your hair turned white, how dark would your scalp get?
 
 ...Wrong answer, I suppose you must be here for the other thing then.
 ```
