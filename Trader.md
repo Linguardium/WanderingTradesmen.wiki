@@ -16,6 +16,11 @@ animal(String)
 animal(String, Integer)
   (Optional) sets the animal id and number of animals that will be spawned with this trader. defaults to "minecraft:trader_llama" and 1
 
+godMode()
+godMode(Boolean)
+  Sets the trader to be invulnerable to most things (falling into the void and creative players can still damage it).
+  Mobs will not chase/pay attention to an invulnerable trader.
+
 texture(String) 
   (Optional) sets the base skin texture for this trader type. defaults to "tradesmen:textures/entity/skivvies.png"
   example: makeTrader().texture("minecraft:textures/entity/wandering_trader.png")
