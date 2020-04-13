@@ -61,5 +61,5 @@ setTrades(Array[Trades[]], Integer[])
   Example: .setTrades([[ TradeObject1, TradeObject2],[TradeObject3]],[1,1])
   Example: The above example has 2 tiers of trades. 2 trades are in the first tier, 1 trade in the 2nd. Each tier will randomly select 1 trade from that tier list to offer to the player.  Vanilla uses a [2,2,2,2,2] pattern for tier counts.
   for more example usage, see the example js files for librarian, armorer, or leatherworker.
-
+  *** NOTE *** if trades are not set, the trader will still be spawned but interacting with them will do nothing. The trader will act as though they are a profession-less villager.
 ```
