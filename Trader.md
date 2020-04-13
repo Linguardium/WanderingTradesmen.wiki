@@ -13,7 +13,8 @@ name(String)
   example: makeTrader().name("npc.tradesmen.joe.name")
 
 animal(String)
-  (Optional) sets the animal id that will be spawned with this trader. defaults to "minecraft:trader_llama"
+animal(String, Integer)
+  (Optional) sets the animal id and number of animals that will be spawned with this trader. defaults to "minecraft:trader_llama" and 1
 
 texture(String) 
   (Optional) sets the base skin texture for this trader type. defaults to "tradesmen:textures/entity/skivvies.png"
