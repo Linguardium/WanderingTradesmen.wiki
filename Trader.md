@@ -1,10 +1,15 @@
 Trader objects define the settings for a type of trader that can be generated.
-to create a trader object, use the `makeTrader()` function.
 
-Trader Object methods
+To create a trader object, use the `makeTrader()` function.
+
+
+### Trader Object methods
+***
 ```
 name(String)
+
   (Optional) sets the name of this trader type. This value is translatable and will either provide the value from the lang file or the value directly if it is missing from the lang file. defaults to "Tradesman"
+
   example: makeTrader().name("One Eye'd Joe")
   example: makeTrader().name("npc.tradesmen.joe.name")
 
@@ -26,7 +31,12 @@ clothes(Float[])
   Integer value is in the form of RGB bytes, where Red is the Most Significant Byte
   example: makeTrader().clothes(0xFF9696)
   example: makeTrader().clothes([255,150,150])
-  example: makeTrader().clothes(1.0,0.5,0.5)
+  example: makeTrader().clothes([1.0,0.5,0.5])
+
+clothes(String, Integer)
+clothes(String, Integer[])
+clothes(Float[])
+  (Optional) combines the above methods
 
 hat(String)
   (Optional) sets the third texture layer for this trader. defaults to "".
@@ -37,6 +47,11 @@ hat(Integer[])
 hat(Float[])
   (Optional) sets the color shift of the third texture layer. defaults to [255,255,255] (white, no color shift)
   for example usage, see clothes(Integer)
+
+hat(String, Integer)
+hat(String, Integer[])
+hat(String, Float[])
+  (Optional) combines the above methods
 
 setTrades(Array[Trades[]], Integer[])
   (Required) sets the trades for this trader type and the number of items to pick from each tier.
