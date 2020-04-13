@@ -9,7 +9,6 @@ To create a trader object, use the `makeTrader()` function.
 name(String)
 
   (Optional) sets the name of this trader type. This value is translatable and will either provide the value from the lang file or the value directly if it is missing from the lang file. defaults to "Tradesman"
-
   example: makeTrader().name("One Eye'd Joe")
   example: makeTrader().name("npc.tradesmen.joe.name")
 
