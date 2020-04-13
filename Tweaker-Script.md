@@ -9,7 +9,7 @@ var TraderTweaker = libcd.require("Tradesmen.TraderTweaker");
 
 next, add a trader. see [Trader](Trader) for information on generating a Trader and [Trades](Trades) for creating trades.
 ```javascript
-TraderTweaker.addTrader( <trader_id> , <Trader Object> );
+TraderTweaker.addTrader( <trader_id> , <trader_object> );
 ```
 
 * **trader_id** - A unique identifier for the trader. It should be in the format of `"namespace:your_trader_id"`. for example: "yourmodid:players_mom"
