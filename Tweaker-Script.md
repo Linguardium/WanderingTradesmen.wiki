@@ -13,6 +13,6 @@ TraderTweaker.addTrader( <trader_id> , <trader_object> );
 ```
 
 * **trader_id** - A unique identifier for the trader. It should be in the format of `"namespace:your_trader_id"`. 
-   - Example: "yourmodid:players_mom"
+   - Example: TraderTweaker.addTrader("yourmodid:players_mom", TraderObject)
 
 * **[Trader Object](Trader)**
