@@ -12,6 +12,7 @@ next, add a trader. see [Trader](Trader) for information on generating a Trader 
 TraderTweaker.addTrader( <trader_id> , <trader_object> );
 ```
 
-* **trader_id** - A unique identifier for the trader. It should be in the format of `"namespace:your_trader_id"`. for example: "yourmodid:players_mom"
+* **trader_id** - A unique identifier for the trader. It should be in the format of `"namespace:your_trader_id"`. 
+   - Example: "yourmodid:players_mom"
 
 * **[Trader Object](Trader)**
