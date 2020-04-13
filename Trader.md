@@ -53,8 +53,14 @@ hat(String, Integer[])
 hat(String, Float[])
   (Optional) combines the above methods
 
+tiered()
+tiered(Boolean)
+  (Optional) sets whether this trader has tiered trade progression. If tiered, the trader will be randomly assigned a tier when spawned. If tiered, the trader will automatically be given the tier specific badge (up to diamond for 5+). defaults to false (not tier limited)
+
 setTrades(Array[Trades[]], Integer[])
   (Required) sets the trades for this trader type and the number of items to pick from each tier.
-  for example usage, see the example js files for librarian, armorer, or leatherworker.
+  Example: .setTrades([[ TradeObject1, TradeObject2],[TradeObject3]],[1,1])
+  Example: The above example has 2 tiers of trades. 2 trades are in the first tier, 1 trade in the 2nd. Each tier will randomly select 1 trade from that tier list to offer to the player.  Vanilla uses a [2,2,2,2,2] pattern for tier counts.
+  for more example usage, see the example js files for librarian, armorer, or leatherworker.
 
 ```
