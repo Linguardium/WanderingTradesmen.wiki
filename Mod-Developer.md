@@ -9,8 +9,8 @@ repositories {
 dependencies {
 	[...]
 
-	modImplementation "io.github.Linguardium:WanderingTradesmen:${project.tradesment_version}"
-	include "io.github.Linguardium:WanderingTradesmen:${project.tradesment_version}"
+	modImplementation "io.github.Linguardium:WanderingTradesmen:${project.tradesmen_version}"
+	include "io.github.Linguardium:WanderingTradesmen:${project.tradesmen_version}"
 }
 ```
 Now, just make a LibCD [Tweaker Script](Tweaker-Script) to generate your traders!
