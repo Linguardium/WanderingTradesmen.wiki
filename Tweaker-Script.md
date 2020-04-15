@@ -1,5 +1,9 @@
-Make a LibCD tweaker script and place it in `resources\data\<yourmodid>\tweakers\` for mod makes or `\data\<your modpack namespace>\tweakers` for modpack makers
- - Understand that LibCD supports more languages than just javascript, but for this demonstration we will use javascript.
+Make a LibCD tweaker script location: 
+ - Mods: `resources\data\<yourmodid>\tweakers\`
+ - Data packs : `data\<your modpack namespace>\tweakers`
+ 
+
+Understand that LibCD supports more languages than just javascript, but for this demonstration we will use javascript.
 
 At the top of the script, include the TraderTweaker from the mod. You can call the variable whatever you would like, in the examples I use the "TraderTweaker" variable to reference it.
 
