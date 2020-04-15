@@ -1,6 +1,6 @@
 Make a LibCD tweaker script location: 
  - Mods: `resources\data\<yourmodid>\tweakers\`
- - Data packs : `data\<your modpack namespace>\tweakers`
+ - Data packs : `data\<your modpack namespace>\tweakers\`
  
 
 Understand that LibCD supports more languages than just javascript, but for this demonstration we will use javascript.
