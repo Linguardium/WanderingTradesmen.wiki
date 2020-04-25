@@ -25,6 +25,11 @@ texture(String)
   (Optional) sets the base skin texture for this trader type. defaults to "tradesmen:textures/entity/skivvies.png"
   example: makeTrader().texture("minecraft:textures/entity/wandering_trader.png")
 
+oldNose(Boolean)
+  (Optional) sets the nose on the trader to be the old Ood style nose rather than the new button nose style I am using.
+  defaults to false.
+  example: makeTrader().oldNose(true)
+
 clothes(String)
   (Optional) sets the second texture layer for this trader type. A blank string will clear this layer. defaults to "minecraft:textures/entity/wandering_trader.png"
   example: makeTrader().clothes("minecraft:textures/entity/villager/type/jungle.png")
